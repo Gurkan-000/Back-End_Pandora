@@ -9,7 +9,7 @@ import org.springframework.data.repository.query.Param;
 import java.util.Set;
 import java.util.UUID;
 
-public interface VarianteAtributoRepository extends JpaRepository<VarianteAtributo, UUID> {
+public interface VarianteAtributoRepository extends JpaRepository<VarianteAtributo, VarianteAtributoId> {
 
     boolean existsById(VarianteAtributoId id);
 
