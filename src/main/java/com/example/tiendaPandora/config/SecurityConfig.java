@@ -70,7 +70,8 @@ public class SecurityConfig {
                                 "/api/valor-atributo/**",
                                 "/api/marca/**",
                                 "/api/producto/**",
-                                "/api/imagen/**"
+                                "/api/imagen/**",
+                                "/api/health/health"
                         ).permitAll()
                         .requestMatchers(
                                 "/api/categoria/**",
