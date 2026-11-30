@@ -73,6 +73,9 @@ public class SecurityConfig {
                                 "/api/imagen/**",
                                 "/api/health/health"
                         ).permitAll()
+                        .requestMatchers(HttpMethod.HEAD,
+                                "/api/health/health"
+                        ).permitAll()
                         .requestMatchers(
                                 "/api/categoria/**",
                                 "/api/subcategoria/**",
